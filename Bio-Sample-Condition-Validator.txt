@@ -1,0 +1,26 @@
+#include<stdio.h>
+int main()
+{
+    float temp,pH;
+    printf("ENTER THE TEMPERATURE AND pH OF THE SAMPLE  :\n");
+    scanf("%f %f",&temp,&pH);
+    printf("TEMPERATURE = %.2f pH = %.2f\n",temp,pH);
+    if(temp>=36.0 && temp<=38.0)
+    {
+        if(pH >= 7.35 && pH <= 7.45) {
+    printf("TEMPERATURE STABLE AND OPTIMAL pH for TESTING\n");
+        }
+    if(pH>7.45) 
+    {
+        printf("REJECTED : SAMPLE TOO ALKALINE\n ");
+    }
+    else if(pH<7.35)
+    {
+        printf("REJECTED : SAMPLE TOO ACIDIC\n");
+    }}
+    
+    else {
+        printf("SAMPLE NOT OPTIMAL FOR TESTING !\n");
+    }
+    return 0;
+}
